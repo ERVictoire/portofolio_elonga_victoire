@@ -1,6 +1,6 @@
-# Portfolio Elonga Rwabahizi Victoire
+# Portfolio El Rwaba Victoire
 
-Premiere version du portfolio professionnel de Elonga Rwabahizi Victoire.
+Portfolio professionnel d'El Rwaba Victoire.
 
 Le site est statique, sans framework ni base de donnees. Il peut etre ouvert directement avec `index.html` ou publie sur GitHub Pages, Netlify, Vercel ou tout hebergeur de fichiers statiques.
 
@@ -19,7 +19,9 @@ Le site est statique, sans framework ni base de donnees. Il peut etre ouvert dir
 - `assets/images/` : photos optimisees du portfolio.
 - `assets/images/projects/` : images optimisees des projets.
 - `assets/videos/` : video web optimisee de presentation.
-- `assets/docs/` : CV PDF telechargeable.
+- `assets/docs/` : CV PDF consultable en ligne.
+- `sitemap.xml` : liste des pages canoniques pour les moteurs de recherche.
+- `robots.txt` : regles d'exploration et emplacement du sitemap.
 
 ## Modifier les images
 
@@ -31,7 +33,7 @@ Placez la video dans `assets/videos/presentation-kamoa.mp4`. La section video de
 
 ## CV
 
-Le bouton de telechargement pointe vers `assets/docs/CV_Elonga_Rwabahizi_Victoire.pdf`.
+Les boutons de consultation pointent vers `assets/docs/CV_Elonga_Rwabahizi_Victoire.pdf`.
 
 ## Contact
 
